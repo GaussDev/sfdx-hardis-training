@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: e9d152c3-62cd-4582-9cb0-3d17a8462713
+    label: Load records in the org
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HandoverItemTemplates
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
