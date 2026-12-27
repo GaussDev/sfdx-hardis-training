@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: c7f09557-f28d-4454-ab11-24c9478fec15
+    label: Create records of Handover Item
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: CreateRecordsHandoverItems
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
